@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="Day RH"/>
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="Day Temp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <EditText
+                android:id="@+id/dayRH"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/dayTemp"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="numberDecimal" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/textView4"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="Night RH" />
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="Night Temp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <EditText
+                android:id="@+id/nightRH"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/nightTemp"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="numberDecimal" />
+        </TableRow>
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <TextView
+                android:id="@+id/textView5"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="Lights Off Time" />
+
+            <TextView
+                android:id="@+id/textView6"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="Lights On Time" />
+        </TableRow>
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <EditText
+                android:id="@+id/lightsOff"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="time" />
+            <EditText
+                android:id="@+id/lightsOn"
+                android:layout_width="0dp"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="time" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+<!--
+            <RadioGroup
+                android:id="@+id/AC1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".25">
+
+                <TextView
+                    android:id="@+id/textView7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AC1" />
+
+                <RadioButton
+                    android:id="@+id/ac1Auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Auto" />
+
+                <RadioButton
+                    android:id="@+id/ac1Off"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Off" />
+
+                <RadioButton
+                    android:id="@+id/ac1Low"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Low" />
+
+                <RadioButton
+                    android:id="@+id/ac1High"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="High" />
+
+            </RadioGroup>
+            <RadioGroup
+                android:id="@+id/AC2"
+                android:layout_width="0dp"
+                android:layout_weight="0.25"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AC2" />
+
+                <RadioButton
+                    android:id="@+id/ac2Auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Auto" />
+
+                <RadioButton
+                    android:id="@+id/ac2Off"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Off" />
+
+                <RadioButton
+                    android:id="@+id/ac2Low"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Low" />
+
+                <RadioButton
+                    android:id="@+id/ac2High"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="High" />
+
+            </RadioGroup>
+            <RadioGroup
+                android:id="@+id/AC3"
+                android:layout_width="0dp"
+                android:layout_weight="0.25"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AC3" />
+
+                <RadioButton
+                    android:id="@+id/ac3Auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Auto" />
+
+                <RadioButton
+                    android:id="@+id/ac3Off"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Off" />
+
+                <RadioButton
+                    android:id="@+id/ac3Low"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Low" />
+
+                <RadioButton
+                    android:id="@+id/ac3High"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="High" />
+
+            </RadioGroup>
+
+            <RadioGroup
+                android:id="@+id/AC4"
+                android:layout_width="0dp"
+                android:layout_weight="0.25"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textVie11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AC4" />
+
+                <RadioButton
+                    android:id="@+id/ac4Auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Auto" />
+
+                <RadioButton
+                    android:id="@+id/ac4Off"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Off" />
+
+                <RadioButton
+                    android:id="@+id/ac4Low"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Low" />
+
+                <RadioButton
+                    android:id="@+id/ac4High"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="High" />
+
+            </RadioGroup>
+//-->
+            <Button
+                android:id="@+id/ac1Button"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="AC1 Auto"
+                app:iconPadding="8dp" />
+
+            <Button
+                android:id="@+id/ac2Button"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="AC2 Auto"
+                app:iconPadding="8dp" />
+
+            <Button
+                android:id="@+id/ac3Button"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="AC3 Auto"
+                app:iconPadding="8dp" />
+
+            <Button
+                android:id="@+id/ac4Button"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="AC4 Auto"
+                app:iconPadding="8dp" />
+
+        </TableRow>
+        <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/ac5Button"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="AC5 Auto"
+                app:iconPadding="8dp" />
+
+            <Button
+                android:id="@+id/ac6Button"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="AC6 Auto"
+                app:iconPadding="8dp" />
+
+            <Button
+                android:id="@+id/ac7Button"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="AC7 Auto"
+                app:iconPadding="8dp" />
+
+            <Button
+                android:id="@+id/ac8Button"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="AC8 Auto"
+                app:iconPadding="8dp" />
+<!--
+            <RadioGroup
+                android:id="@+id/AC5"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".25">
+
+                <TextView
+                    android:id="@+id/textView12"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AC5" />
+
+                <RadioButton
+                    android:id="@+id/ac5Auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Auto" />
+
+                <RadioButton
+                    android:id="@+id/ac5Off"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Off" />
+
+                <RadioButton
+                    android:id="@+id/ac5Low"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Low" />
+
+                <RadioButton
+                    android:id="@+id/ac5High"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="High" />
+
+            </RadioGroup>
+            <RadioGroup
+                android:id="@+id/AC6"
+                android:layout_width="0dp"
+                android:layout_weight="0.25"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView13"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AC6" />
+
+                <RadioButton
+                    android:id="@+id/ac6Auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Auto" />
+
+                <RadioButton
+                    android:id="@+id/ac6Off"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Off" />
+
+                <RadioButton
+                    android:id="@+id/ac6Low"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Low" />
+
+                <RadioButton
+                    android:id="@+id/ac6High"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="High" />
+
+            </RadioGroup>
+
+            <RadioGroup
+                android:id="@+id/AC7"
+                android:layout_width="0dp"
+                android:layout_weight="0.25"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView14"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AC7" />
+
+                <RadioButton
+                    android:id="@+id/ac7Auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Auto" />
+
+                <RadioButton
+                    android:id="@+id/ac7Off"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Off" />
+
+                <RadioButton
+                    android:id="@+id/ac7Low"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Low" />
+
+                <RadioButton
+                    android:id="@+id/ac7High"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="High" />
+
+            </RadioGroup>
+
+            <RadioGroup
+                android:id="@+id/AC8"
+                android:layout_width="0dp"
+                android:layout_weight="0.25"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/textView15"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AC8" />
+
+                <RadioButton
+                    android:id="@+id/ac8Auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Auto" />
+
+                <RadioButton
+                    android:id="@+id/ac8Off"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Off" />
+
+                <RadioButton
+                    android:id="@+id/ac8Low"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Low" />
+
+                <RadioButton
+                    android:id="@+id/ac8High"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="High" />
+
+            </RadioGroup>
+    //-->
+        </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <Button
+            android:id="@+id/dh1Button"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="DH1 Auto"
+            app:iconPadding="8dp" />
+
+        <Button
+            android:id="@+id/dh2Button"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="DH2 Auto"
+            app:iconPadding="8dp" />
+
+        <Button
+            android:id="@+id/dh3Button"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="DH3 Auto"
+            app:iconPadding="8dp" />
+
+        <Button
+            android:id="@+id/dh4Button"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="DH4 Auto"
+            app:iconPadding="8dp" />
+
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <Button
+            android:id="@+id/dh5Button"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="DH5 Auto"
+            app:iconPadding="8dp" />
+
+        <Button
+            android:id="@+id/dh6Button"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="DH6 Auto"
+            app:iconPadding="8dp" />
+
+        <Button
+            android:id="@+id/dh7Button"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="DH7 Auto"
+            app:iconPadding="8dp" />
+
+        <Button
+            android:id="@+id/dh8Button"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="DH8 Auto"
+            app:iconPadding="8dp" />
+    </TableRow>
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <Button
+            android:id="@+id/btnAllOff"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="All Off" />
+
+        <Button
+            android:id="@+id/btnAllAuto"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="All Auto" />
+    </TableRow>
+</TableLayout>
+
